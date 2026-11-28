@@ -1,6 +1,6 @@
 # Reconocimiento de contacto en la transferencia de objetos
 
-Pipeline de visión por computador para reconocimiento de estados de contacto mano-objeto.
+Pipeline de visión por computador para el reconocimiento de estados de contacto durante la transferencia de objetos.
 
 ## Estructura del repositorio
 * `dataset_features.csv`: Características extraídas y etiquetas (*ground truth*).
@@ -9,10 +9,10 @@ Pipeline de visión por computador para reconocimiento de estados de contacto ma
 * `pipeline_contacto.ipynb` / `.py`: Código principal de entrenamiento y evaluación.
 
 ## Dataset (Frames originales)
-Los frames y videos crudos están alojados en Google Drive: [Carpeta del dataset](PEGAR_TU_LINK_DE_DRIVE_AQUI)
+Los frames y videos crudos están alojados en Google Drive: [Carpeta del dataset](PEGAR_AQUI_TU_LINK_DE_DRIVE)
 
 ## Uso en Google Colab
 ```bash
-git clone [https://github.com/jeancarloe133/HandObject-Contact-Recognition.git](https://github.com/jeancarloe133/HandObject-Contact-Recognition.git)
-cd HandObject-Contact-Recognition
+git clone [https://github.com/jeancarloe133/ObjectTransfer-Contact-Recognition.git](https://github.com/jeancarloe133/ObjectTransfer-Contact-Recognition.git)
+cd ObjectTransfer-Contact-Recognition
 ```
