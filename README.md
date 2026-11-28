@@ -10,7 +10,7 @@ Pipeline de visión por computador para el reconocimiento de estados de contacto
 * `prueba_preliminar_resultado.jpg`: Visualización preliminar de inferencia.
 
 ## Dataset (Frames originales)
-Los videos crudos (`Train` y `Test` en `.zip`) y el respaldo del `.csv` están alojados en Google Drive: [Carpeta del dataset](PEGA_AQUI_TU_ENLACE_WEB_DE_DRIVE)
+Los videos crudos (`Train` y `Test` en `.zip`) y el respaldo del `.csv` están alojados en Google Drive: [Carpeta del dataset](https://drive.google.com/drive/folders/1LCCB2BHa87UqEjNhKdrtVaiEtsTA_Nhq?usp=sharing)
 
 ## Uso en Google Colab
 ```bash
