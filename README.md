@@ -12,8 +12,18 @@ Pipeline de visión por computador para el reconocimiento de estados de contacto
 ## Dataset (Frames originales)
 Los videos crudos (`Train` y `Test` en `.zip`) y el respaldo del `.csv` están alojados en Google Drive: [Carpeta del dataset](https://drive.google.com/drive/folders/1LCCB2BHa87UqEjNhKdrtVaiEtsTA_Nhq?usp=sharing)
 
-## Uso en Google Colab
+## Cómo reproducir
+
+1. Abrir `pipeline_contacto.ipynb` en Google Colab.
+2. Subir a `/content/` los zips de videos `Train` y `Test` (enlace de Drive arriba).
+3. Ejecutar todas las celdas. Las librerías se instalan en la primera celda:
+
 ```bash
-git clone [https://github.com/jeancarloe133/ObjectTransfer-Contact-Recognition.git](https://github.com/jeancarloe133/ObjectTransfer-Contact-Recognition.git)
-cd ObjectTransfer-Contact-Recognition
+pip install ultralytics mediapipe xgboost scikit-learn scipy opencv-python-headless
+```
+
+Para clonar el repo:
+
+```bash
+git clone https://github.com/jeancarloe133/Reconocimiento-de-contacto-en-la-transferencia-de-objetos.git
 ```
