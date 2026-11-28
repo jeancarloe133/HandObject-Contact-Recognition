@@ -1,7 +1,5 @@
 #Reconocimiento de contacto en la transferencia de objetos
 
-# HandObject-Contact-Recognition
-
 Pipeline de visión por computador para reconocimiento de estados de contacto mano-objeto.
 
 ## Estructura del repositorio
