@@ -1,4 +1,4 @@
-#Reconocimiento de contacto en la transferencia de objetos
+# Reconocimiento de contacto en la transferencia de objetos
 
 Pipeline de visión por computador para reconocimiento de estados de contacto mano-objeto.
 
