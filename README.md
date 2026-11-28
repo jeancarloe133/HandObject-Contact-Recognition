@@ -5,11 +5,12 @@ Pipeline de visión por computador para el reconocimiento de estados de contacto
 ## Estructura del repositorio
 * `dataset_features.csv`: Características extraídas y etiquetas (*ground truth*).
 * `splits/`: División por sujetos (`train_subjects.txt`, `val_subjects.txt`, `test_subjects.txt`).
-* `weights/`: Pesos entrenados del modelo.
+* `weights/`: Pesos entrenados del modelo (`mlp_contact.pt`, `xgb_contact.json`).
 * `pipeline_contacto.ipynb` / `.py`: Código principal de entrenamiento y evaluación.
+* `prueba_preliminar_resultado.jpg`: Visualización preliminar de inferencia.
 
 ## Dataset (Frames originales)
-Los frames y videos crudos están alojados en Google Drive: [Carpeta del dataset](PEGAR_AQUI_TU_LINK_DE_DRIVE)
+Los videos crudos (`Train` y `Test` en `.zip`) y el respaldo del `.csv` están alojados en Google Drive: [Carpeta del dataset](PEGA_AQUI_TU_ENLACE_WEB_DE_DRIVE)
 
 ## Uso en Google Colab
 ```bash
